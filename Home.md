@@ -9,12 +9,12 @@
 Requested by users:
 - Multi-input example notebook
 - Multi-input plotting functionality, including 2D plots or 1D plots by fixing one dimension
-- Improving performance and memory usage for our models, locate bottlenecks, and test high dimensional / large data sets. How does MOGPTK scale? (#17, #29)
+- Improving performance and memory usage for our models, locate bottlenecks, and test high dimensional / large data sets. How does MOGPTK scale? (https://github.com/GAMES-UChile/mogptk/issues/#17, https://github.com/GAMES-UChile/mogptk/issues/#29)
 
 Possible extensions:
-- Variational GPs (#3)
-- Sparse GPs (#3)
-- Warped GPs (#1)
+- Variational GPs (https://github.com/GAMES-UChile/mogptk/issues/#3)
+- Sparse GPs (https://github.com/GAMES-UChile/mogptk/issues/#3)
+- Warped GPs (https://github.com/GAMES-UChile/mogptk/issues/#1)
 - Sinc and other kernels
-- Improve stability and performance of BNSE estimation (#19)
-- Different likelihood per channel (#11)
+- Improve stability and performance of BNSE estimation (https://github.com/GAMES-UChile/mogptk/issues/#19)
+- Different likelihood per channel (https://github.com/GAMES-UChile/mogptk/issues/#11)
